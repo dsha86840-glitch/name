@@ -1,0 +1,9 @@
+empty=[]
+empty.append("fruit")
+empty.append("movie")
+empty.append("num")
+empty.append("objj")
+print(empty)
+empty.pop(2)
+empty.insert(1,"list")
+print(empty)
